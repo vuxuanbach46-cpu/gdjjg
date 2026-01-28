@@ -1,0 +1,21 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #F1F3F7;
+}
+header{
+    background: linear-gradient(to right, rgb(108, 108, 253), #3884EB);
+}
+header h1 {
+}
+header img {
+    height: 250px;
+    width: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    transform: 50%;
+}
